@@ -1,30 +1,46 @@
----
-layout: default
-title: 首頁
----
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首頁｜林林閒雲的旅行手帳</title>
+<meta name="description" content="林林閒雲的旅行手帳：希臘愛琴海、天空之城、愛琴海三島，照片和旅行故事一篇一篇慢慢寫。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="site-title" href="index.html">林林閒雲的旅行手帳</a>
+  <p class="site-subtitle">希臘愛琴海・天空之城・愛琴海三島</p>
+  <nav>
+    <a href="index.html">首頁</a>
+  </nav>
+</header>
+<main class="wrap">
 <section class="hero">
   <span class="badge">我的旅行部落格</span>
-  <h1>{{ site.title }}</h1>
+  <h1>林林閒雲的旅行手帳</h1>
   <p>把走過的地方、拍下的照片和旅行中的小事，一篇一篇慢慢寫下來。</p>
-  <p>這裡先從希臘 15 日開始，之後寫幾篇、這裡就會自動出現幾篇。</p>
+  <p>這裡先從希臘 15 日開始，之後會再慢慢加上新的文章。</p>
 </section>
 
-{% for post in site.posts %}
 <article class="card">
-  {% if post.cover %}
-  <a href="{{ post.url | relative_url }}"><img src="{{ post.cover | relative_url }}" alt="{{ post.title }}"></a>
-  {% endif %}
-  <p class="meta">
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
-    {% for category in post.categories %}
-      <span class="tag">{{ category }}</span>
-    {% endfor %}
-    {% for tag in post.tags %}
-      <span class="tag tag-light">{{ tag }}</span>
-    {% endfor %}
-  </p>
-  <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-  <p>{{ post.excerpt | strip_html | truncate: 140 }}</p>
-  <a class="btn" href="{{ post.url | relative_url }}">閱讀這一篇</a>
+  <a href="greece-day1-day2.html"><img src="05-white-tower-waterfront.jpg" alt="理想旅遊希臘15日 Day 1–2｜桃園出發・伊斯坦堡轉機・薩羅尼加白塔與聖索菲亞教堂"></a>
+  <p class="meta"><time datetime="2025-05-23">2025年5月23日</time> <span class="tag">希臘15日</span><span class="tag tag-light">薩羅尼加</span><span class="tag tag-light">白塔</span><span class="tag tag-light">聖索菲亞教堂</span><span class="tag tag-light">土耳其航空</span></p>
+  <h2><a href="greece-day1-day2.html">理想旅遊希臘15日 Day 1–2｜桃園出發・伊斯坦堡轉機・薩羅尼加白塔與聖索菲亞教堂</a></h2>
+  <p>114年5月22日從桃園機場出發，搭土耳其航空經伊斯坦堡轉機，隔天抵達希臘薩羅尼加。看白塔、走上城區城牆、喝咖啡、參觀聖索菲亞教堂，吃 Mamalouka 午餐，隔天還有滿滿希臘餅的飯店早餐。</p>
+  <a class="btn" href="greece-day1-day2.html">閱讀這一篇</a>
 </article>
-{% endfor %}
+
+<article class="card">
+  <a href="greece-15-days.html"><img src="greece-poster.jpg" alt="希臘15日行程總覽｜愛琴海神話浪漫之旅"></a>
+  <p class="meta"><time datetime="2025-06-05">2025年6月5日</time> <span class="tag">希臘</span><span class="tag tag-light">天空之城</span><span class="tag tag-light">愛琴海三島</span><span class="tag tag-light">理想旅遊</span></p>
+  <h2><a href="greece-15-days.html">希臘15日行程總覽｜愛琴海神話浪漫之旅</a></h2>
+  <p>114年5月22日至6月5日，從薩羅尼加、天空之城、德爾菲、雅典，到克里特島、聖托里尼、米克諾斯和那普良。這一篇整理交通、住宿和沿途照片。</p>
+  <a class="btn" href="greece-15-days.html">閱讀這一篇</a>
+</article>
+</main>
+<footer class="site-footer">
+  <p>林林閒雲的旅行手帳・把旅行寫成手帳，一篇一篇慢慢來</p>
+</footer>
+</body>
+</html>
