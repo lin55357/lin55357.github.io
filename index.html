@@ -1,0 +1,30 @@
+---
+layout: default
+title: 首頁
+---
+<section class="hero">
+  <span class="badge">我的旅行部落格</span>
+  <h1>{{ site.title }}</h1>
+  <p>把走過的地方、拍下的照片和旅行中的小事，一篇一篇慢慢寫下來。</p>
+  <p>這裡先從希臘 15 日開始，之後寫幾篇、這裡就會自動出現幾篇。</p>
+</section>
+
+{% for post in site.posts %}
+<article class="card">
+  {% if post.cover %}
+  <a href="{{ post.url | relative_url }}"><img src="{{ post.cover | relative_url }}" alt="{{ post.title }}"></a>
+  {% endif %}
+  <p class="meta">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
+    {% for category in post.categories %}
+      <span class="tag">{{ category }}</span>
+    {% endfor %}
+    {% for tag in post.tags %}
+      <span class="tag tag-light">{{ tag }}</span>
+    {% endfor %}
+  </p>
+  <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+  <p>{{ post.excerpt | strip_html | truncate: 140 }}</p>
+  <a class="btn" href="{{ post.url | relative_url }}">閱讀這一篇</a>
+</article>
+{% endfor %}

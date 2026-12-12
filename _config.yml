@@ -1,0 +1,11 @@
+title: 林林閒雲的旅行手帳
+description: 把走過的地方、拍下的照片和旅行中的小事，一篇一篇慢慢寫下來。希臘愛琴海、天空之城、愛琴海三島旅行紀錄。
+lang: zh-Hant
+url: "https://lin55357.github.io"
+baseurl: ""
+permalink: /posts/:title/
+markdown: kramdown
+timezone: Asia/Taipei
+
+# 不使用任何 plugin、不使用需要額外 gem 的主題，
+# 這樣 GitHub Pages 免費版可以直接建置。
