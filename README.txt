@@ -1,37 +1,13 @@
-林林閒雲的旅行手帳
-部落格平面版 v5 說明
-================================
+分類版 v7 上傳說明
 
-這一版是「平面版」：全部檔案都在最外層，不用任何資料夾。
-因為 GitHub 網頁上傳會把資料夾攤平，平面版就不會出問題。
+把這 7 個檔案全部上傳到 GitHub 倉庫根目錄，覆蓋舊檔：
+index.html
+style.css
+categories.html
+tags.html
+about.html
+greece-day1-day2.html
+greece-15-days.html
 
-你的網址：https://lin55357.github.io
-照片之前已經上傳到倉庫最外層了，這次不用再上傳照片。
-
-一、這次要上傳的檔案（只要這 4 個）
---------------------------------
-1. index.html            首頁（覆蓋舊的）
-2. greece-day1-day2.html 第一篇文章 Day 1–2（含 3 支 YouTube 影片）
-3. greece-15-days.html   希臘15日行程總覽
-4. style.css             網站樣式（覆蓋舊的）
-
-二、上傳方法
---------------------------------
-1. 打開倉庫 https://github.com/lin55357/lin55357.github.io
-2. 點 Add file（新增文件）→ Upload files（上傳文件）
-3. 把上面 4 個檔案拖進去（不要拖資料夾，不要上傳壓縮檔）
-4. 點綠色 Commit changes
-5. 等 1 到 3 分鐘，打開 https://lin55357.github.io
-   如果還是舊畫面，按 Ctrl + F5 重新整理
-
-倉庫裡舊的 .md、default.html、post.html、template.md、_config.yml
-留著沒關係，不會影響網站，不用刪。
-
-三、以後寫新文章
---------------------------------
-不用自己改程式。把照片和想寫的內容傳給布丁，布丁會做好：
-- 一個新的文章 html 檔
-- 更新好的 index.html（首頁會多一張文章卡片）
-- 壓縮整理好的照片（英文檔名）
-你只要把這些檔案全部平面上傳到倉庫最外層，按 Commit changes 就好，
-一樣不用資料夾、不用買網域、完全免費。
+照片不用重新上傳。
+上傳後等 1 分鐘，重新整理 https://lin55357.github.io
