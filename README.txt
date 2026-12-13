@@ -1,14 +1,5 @@
-分類版 v9 上傳說明
+首頁修正 v10
 
-把這 8 個檔案全部上傳到 GitHub 倉庫根目錄，覆蓋舊檔：
-index.html
-style.css
-categories.html
-tags.html
-about.html
-greece-preface.html
-greece-day1-day2.html
-greece-15-days.html
-
-照片不用重新上傳。
-上傳後等 1 分鐘，重新整理部落格。
+只上傳 index.html 一個檔案，覆蓋舊檔。
+首頁拿掉行程總覽那張卡，只留心得和 Day 1–2。
+行程總覽文章還在分類裡，沒有刪除。
