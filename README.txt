@@ -1,6 +1,3 @@
-Day 3 影片版 v29
-
-先解壓縮全部，只上傳 greece-day3-meteora.html 一個檔到 GitHub 根目錄覆蓋。
-其他照片不用再上傳，舊版 v28 以前不用再傳。
-新增：瓦爾拉姆修道院段落後嵌入 YouTube 影片「天空之城邁泰奧拉影片」https://youtu.be/IRAp0orLwL0
-保留修正：巨石紅瓦屋頂那張圖說為「Grand Meteora Hotel 旅館拍的巨石｜114年5月24日」。
+部落格 v30 最新文章順序修正
+順序：Day 3、Day 1-2、心得（最下面）
+先「解壓縮全部」，把 7 個 html 平面上傳 GitHub 根目錄覆蓋，照片不用再傳。舊版 v29 以前不用再傳。
