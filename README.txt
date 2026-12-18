@@ -1,4 +1,3 @@
-心得票券小包 v2（姓名已拿掉）
-先「解壓縮全部」，再把 3 個檔案（greece-preface.html、greece-tickets-list.jpg、greece-tickets-original.jpg）平面上傳到 GitHub 根目錄覆蓋。
-票券照片中 SeaJets 船票乘客姓名已遮蓋。舊的 blog-preface-tickets.zip 不用再傳，只傳這一包。
-這一包只有心得頁和票券照片，沒有其他天的照片。
+Day 3 票券包：瓦爾拉姆修道院門票 07、盧薩諾修道院介紹摺頁 08 已放入修道院段；希臘餅照片與側欄最新文章（Day 4 → Day 3 → Day 1–2 → 心得）一併在包內。
+先「解壓縮全部」，全部檔案平面上傳到 GitHub 根目錄覆蓋，不要放資料夾。
+這一包只有 Day 3，不要和 Day 1–2 包混在一起。舊的 blog-day3-v33-pie.zip 不用再傳。
