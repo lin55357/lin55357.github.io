@@ -1,11 +1,5 @@
-網站主標題改「旅行足跡」小包
-================================
-內容：8 個 html（index / categories / tags / about / 心得 / Day 1-2 / Day 3 / Day 4）
-改了什麼：網站名稱、主標題、側欄標題 linlin 改「旅行足跡」（跟痞客邦一樣）；作者名保留 linlin，文章內容和照片都沒動。
+Day 1-2 薩羅尼加路線動畫小包
 
-上傳方法：
 1. 先「解壓縮全部」
-2. 到 GitHub 倉庫 lin55357.github.io，Add file → Upload files
-3. 把解壓出的 8 個 html 平面上傳（不要傳資料夾、不要傳 README），同名覆蓋
-4. Commit 後等 1-2 分鐘，開 https://lin55357.github.io/ 看左上主標題變「旅行足跡」
-5. Vercel（lin55357githubio.vercel.app）連的是同一個 GitHub 倉庫，儲存後會自動同步更新，不用另外上傳
+2. 把解壓出的 3 個檔案（greece-day1-day2.html、day1-2-thessaloniki-route.mp4、day1-2-thessaloniki-route-poster.jpg）平面上傳到 GitHub 倉庫 lin55357.github.io，覆蓋同名檔案（README 不用傳）
+3. 等 1-2 分鐘，開 lin55357.github.io 的 Day 1-2 文章，薩羅尼加海濱段就有路線動畫，點播放即可。Vercel 備用站會自動同步。
