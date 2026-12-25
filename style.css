@@ -53,3 +53,19 @@ ul{line-height:2}
 .tag,.tag-light{display:inline-block;border:1px solid #d8cfbc;border-radius:999px;padding:2px 12px;margin:4px;font-size:14px}
 .journey{margin:0 0 28px}.journey-name{font-size:20px}.count{color:#8a7f6d}.muted,.journey-note{color:#6d6455}
 .article-list,.journey-list{list-style:none;padding:0}.video-embed,.video-shorts{column-span:all}
+
+/* home fix 2026-12-25: landscape hero, GREECE overlay visible, elegant cards */
+.hero img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+.hero figcaption{position:absolute;bottom:30px;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.65)}
+.poster-full{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+.card{max-width:920px;margin:0 auto 64px;padding-bottom:44px;border-bottom:1px solid #e5ded2;text-align:center}
+.card img{aspect-ratio:16/9;max-height:480px;object-fit:cover}
+.card .meta,.card-date{margin-top:22px}
+.card h2{line-height:1.65}
+@media(max-width:760px){.hero figcaption{bottom:16px}.hero-big{font-size:30px}}
+
+/* home cabin 2026-12-25: forest cabin hero, title overlay visible */
+.hero img{aspect-ratio:16/9;object-fit:cover;object-position:center}
+.hero figcaption{bottom:34px}
+.hero .hero-big{letter-spacing:.35em}
+@media(max-width:760px){.hero figcaption{bottom:18px}.hero .hero-big{font-size:30px}}
