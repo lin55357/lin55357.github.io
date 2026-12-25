@@ -62,16 +62,6 @@
 <button type="button" class="gallery-thumb" data-src="greece-handbook-16.jpg" data-cap="第14天 國立考古博物館・第15天 06月05日 伊斯坦堡 → 桃園（下）"><img src="greece-handbook-16.jpg" alt="第14天 國立考古博物館・第15天 06月05日 伊斯坦堡 → 桃園（下）"><span>第14天下</span></button>
   </div>
 </div>
-<script>
-(function(){
- var thumbs=[].slice.call(document.querySelectorAll('#handbook-gallery .gallery-thumb'));
- var img=document.getElementById('gallery-img'),cap=document.getElementById('gallery-cap'),count=document.getElementById('gallery-count'),idx=0;
- function show(i){idx=(i+thumbs.length)%thumbs.length;img.src=thumbs[idx].dataset.src;img.alt=thumbs[idx].dataset.cap;cap.textContent=thumbs[idx].dataset.cap;count.textContent=(idx+1)+' / '+thumbs.length;thumbs.forEach(function(t,j){t.classList.toggle('active',j===idx)});thumbs[idx].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});}
- thumbs.forEach(function(t,i){t.addEventListener('click',function(){show(i)})});
- document.getElementById('gallery-prev').addEventListener('click',function(){show(idx-1)});
- document.getElementById('gallery-next').addEventListener('click',function(){show(idx+1)});
-})();
-</script>
 
 <h2>第一段：薩羅尼加與天空之城（5/22－5/24）</h2>
 <p>5月22日晚上在桃園機場集合，搭 TK25 夜飛伊斯坦堡，再轉 TK1881 前往薩羅尼加。第一晚住 Grand Hotel Palace，晚上在飯店吃晚餐自助餐，隔天前往卡蘭巴卡與邁泰奧拉天空之城，住 Grand Meteora Hotel。</p>
