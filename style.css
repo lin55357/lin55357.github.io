@@ -201,8 +201,14 @@ a:hover{opacity:0.7;text-decoration:none}
 .site-footer nav a{margin:0 10px;color:#666}
 
 @media(max-width:760px){
-  .site-title{font-size:24px}
-  .hero img{height:40vh}
+  .site-header .site-title{font-size:24px; letter-spacing:0.1em;}
+  .site-header .site-subtitle{font-size:11px; letter-spacing:0.2em; margin:8px 0 15px;}
+  .site-header .site-nav a{font-size:13px; margin:0 8px;}
+  .site-header .hero img{height:50vh;}
+  .hero img{height:35vh}
+  .hero-big{font-size:24px; letter-spacing:0.1em;}
+  .hero-small{font-size:11px; letter-spacing:0.2em;}
   .card h2{font-size:18px}
   .post h1{font-size:22px}
+  .wrap{padding:20px 15px 60px;}
 }
